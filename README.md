@@ -15,8 +15,7 @@ I build software and data systems for East African businesses: Swahili-first, of
 |---|---|
 | [telematics-safety-engine](https://github.com/lonyoriconsulting-maker/telematics-safety-engine) | Fleet risk scoring with fuel-siphoning detection. 27 pytest tests, GitHub Actions CI. |
 | [three-brothers-guest-house](https://github.com/lonyoriconsulting-maker/three-brothers-guest-house) | Offline-first guest house management PWA built for a real guest house in Morogoro. |
-| [hotel-ops-desk](https://github.com/lonyoriconsulting-maker/hotel-ops-desk) | Hospitality operations desk for guest houses and small hotels. |
-| [karakana-ledger-v2](https://github.com/lonyoriconsulting-maker/karakana-ledger-v2) | Swahili-first, offline-first bookkeeping PWA for small shops and garages. |
+| [fleet-ops-os](https://github.com) | Fleet & Logistics Operations Manager operating system — modules 1–4. |
 
 ## Stack
 Django / DRF, React, PostgreSQL, Python, pytest, GitHub Actions

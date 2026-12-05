@@ -1,3 +1,1 @@
-# LERO Systems
-**Lonyori Ole-Meiludie** • Founder & Principal Systems / Digital Twin Architect  
-📍 **Arusha, Tanzania** • Swahili-First, Offline-First & AI-Enabled Operational Systems
+Get-Content "D:\blender-3d\PROFILE_README.md" -Raw | Set-Clipboard

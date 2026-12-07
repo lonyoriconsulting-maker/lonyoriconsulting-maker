@@ -10,7 +10,7 @@ I connect the scattered parts of an operation (power, water, vehicles, bookings 
 * **Fleet and operations systems:** [`fleet-ops-os`](https://github.com/lonyoriconsulting-maker/fleet-ops-os) (in progress), [`telematics-safety-engine`](https://github.com/lonyoriconsulting-maker/telematics-safety-engine) (fleet risk scoring and fuel-siphoning detection, 27 tests, CI) and [`fleet-performance-analysis`](https://github.com/lonyoriconsulting-maker/fleet-performance-analysis).
 * **Business software:** Django/DRF, React and PostgreSQL, including a guest house management app built for a family-run guest house in Morogoro.
 
-- **WhatsApp & offline fleet quoting:** [`fleet-quote-twin`](https://github.com) — turns WhatsApp safari inquiries into priced PDF + WhatsApp quotes in <3 min with live telematics risk scoring.
+- **WhatsApp & offline fleet quoting:** [`fleet-quote-twin`](https://github.com/lonyoriconsulting-maker/fleet-quote-twin) — turns WhatsApp safari inquiries into priced PDF + WhatsApp quotes in <3 min with live telematics risk scoring.
 
 ### Start here (live demos)
 * [Arusha Solar Digital Twin](https://lonyoriconsulting-maker.github.io/arusha-solar-digital-twin/) · [code](https://github.com/lonyoriconsulting-maker/arusha-solar-digital-twin)

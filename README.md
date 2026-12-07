@@ -1,13 +1,20 @@
 # LERO Systems / Consulting
-**Lonyori Ole-Meiludie** • Founder & Principal Digital Twin & Systems Architect  
-📍 **Arusha, Tanzania** • Swahili-First, Offline-First & AI-Enabled Operational Systems
 
-I bridge **Computer & Information Management, Field Operations Leadership, and AI-Enabled 3D Simulation**—building practical operational software and interactive 3D digital twins for East Africa's clean energy, eco-tourism, and climate-smart agriculture sectors.
+**Lonyori Ole-Meiludie** · Founder & Systems and Operations Integration Lead
+📍 Arusha, Tanzania · Operational systems and 3D digital twins for tourism, fleets and clean energy
 
-### Core Capabilities
-* **AI-Enabled Operational Digital Twins:** Browser-based 3D command centers combining real-time telemetry, yield forecasting, and automated maintenance advisors.
-* **Systems & Fleet Operations:** Custom operational platforms (`Fleet Operations OS`, `Telematics Safety Engine`) and offline-first hospitality software (`Three Brothers Guest House`).
-* **Data & Workflow Automation:** Backend APIs (`Django / DRF`, `FastAPI`), telemetry pipelines, and operations audit frameworks.
+I connect the scattered parts of an operation (power, water, vehicles, bookings and cash) into one system you can see and run. I show the idea first as a working 3D digital twin, then build the real thing with you. My background is computer and information management plus hands-on hospitality operations.
 
-### Live Interactive Prototypes
-Explore our live 3D operational simulations in the pinned repositories below. *(Note: Protected evaluation portals require an authorized reviewer access code—contact LERO Systems / Consulting to request due-diligence access.)*
+### What I build
+* **Operational digital twins:** browser-based 3D models of real operations, built with Blender, Python and Three.js. The Arusha solar farm is live. A safari camp twin and a Mount Meru greenhouse twin are in progress.
+* **Fleet and operations systems:** `fleet-ops-os` (in progress), `telematics-safety-engine` (fleet risk scoring and fuel-siphoning detection, 27 tests, CI) and `fleet-performance-analysis`.
+* **Business software:** Django/DRF, React and PostgreSQL, including a guest house management app built for a family-run guest house in Morogoro.
+
+### Start here
+* [Arusha Solar Digital Twin (live demo)](https://lonyoriconsulting-maker.github.io/arusha-solar-digital-twin/)
+* `safari-camp-digital-twin`
+* `fleet-ops-os`
+
+### Work with me
+Running a camp, lodge or fleet in Northern Tanzania? I can build a working model of your operation first, so you see the value before committing to more.
+📧 lonyori.consulting@gmail.com

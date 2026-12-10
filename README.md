@@ -1,6 +1,6 @@
 # LERO Systems / Consulting
 
-**Lonyori Ole-Meiludie** · Founder & Systems and Operations Integration Lead
+**Lonyori Ole-Meiludie** · Founder & Systems and Digital Twin Architect
 📍 Arusha, Tanzania · Operational systems and 3D digital twins for tourism, fleets and clean energy
 
 I connect the scattered parts of an operation (power, water, vehicles, bookings and cash) into one system you can see and run. I show the idea first as a working 3D digital twin, then build the real thing with you. My background is computer and information management plus hands-on hospitality operations.
